@@ -1,0 +1,48 @@
+body{
+    background-image: url(kepek/hatterem3.jpg);   
+}
+
+.szoveg{
+    background-color: white;
+    margin: 450px;
+    padding: 10px;
+    text-align: justify;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1{
+    text-transform: uppercase;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border-bottom: 2px solid;
+}
+
+h2{
+    text-transform: uppercase;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+}
+
+#elefant1{
+    float: left;
+    padding: 2px;
+    border: 1px solid;
+    margin: 10px;
+}
+
+#elefant2{
+   float: right;
+   padding: 2px;
+   border: 1px solid;
+   margin: 10px;
+}
+
+#elefant3{
+    float: left;
+    padding: 2px;
+    border: 1px solid;
+    margin: 10px;
+}
+
+.clear{
+    clear: both;
+}
